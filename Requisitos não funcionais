@@ -1,0 +1,10 @@
+#Requisitos não funcionais
+RNF1 - Sistema deve responder em menos de 5 segundos 
+RNF2 - Sistema deve ficar disponível 99.9% do tempo
+
+Requisito de Software
+RS1 - O sistema deve funcionar no Windows
+RS2 - O sitema deve funionar na internet
+RS3 - O sistema dfeve funcionar no celular e redimensionar automaticamente
+RS4 - O sistema deve ser seguro para o usuário
+RS5 - O sitema deve ter uma interface intuitiva e não difícil de mexer 
